@@ -4,7 +4,7 @@ def _ticks = System.nanoTime()
 
 /**********************************************************************
  https://projecteuler.net/problem=66
- http://keyzero.wordpress.com/YYYY/MM/DD/project-euler-problem-66/
+ http://keyzero.wordpress.com/2026/12/17/project-euler-problem-66/
  *********************************************************************/
 
 def pell(D) {
